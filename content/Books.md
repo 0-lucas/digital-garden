@@ -56,6 +56,7 @@ ___
 - [[_AutoML_Bible_1676031584.pdf|Automated Machine Learning]]
 - [[o Thoughtful Machine Learning with Python by Matthew Kirk.pdf|Thoughtful Machine Learning with Python]]
 - [[PyTorch Pocket Reference Building and Deploying Deep Learning Models (Joe Papa).pdf|PyTorch Pocket Reference]]
+- [[TinyTorch-Book.pdf|Tiny Torch]]
 - [[Programming PyTorch for Deep Learning Creating and Deploying Deep Learning Applications (Ian Pointer).pdf|Programming PyTorch for Deep Learning]]
 - [[Machine Learning with Python Cookbook Practical Solutions from Preprocessing to Deep Learning by Chris Albon.pdf|Machine Learning with Python Cookbook]]
 - [[Hands-On Unsupervised Learning Using Python  (Ankur A. Patel).pdf|Hands-On: Unsupervised Learning]]
