@@ -11,7 +11,7 @@ The primary artifact of *SDD* is the *specification*, which draws parallels to o
 ___
 # How does it work?
 
-*SDD* can be organized in seven phases, grouped into three broader groups:
+*SDD* can be organized in seven phases, grouped into three broader groups
 ### Shape the work 
 - #### Idea
 	**Broad exploration** of options for tooling, architecture, development decisions which can be implemented in the application.
@@ -33,3 +33,6 @@ ___
 	Check the *implementation* against the contract made in the *spec*, with evidence of execution.
 
 ![[Spec Driven Development-1797100541188.webp]]
+
+>[!tip] Each gate is a human approval.
+
