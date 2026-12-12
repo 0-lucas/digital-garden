@@ -11,21 +11,25 @@ The primary artifact of *SDD* is the *specification*, which draws parallels to o
 ___
 # How does it work?
 
-*SDD* can be organized in seven phases:
-
+*SDD* can be organized in seven phases, grouped into three broader groups:
 ### Shape the work 
 - #### Idea
 	**Broad exploration** of options for tooling, architecture, development decisions which can be implemented in the application.
-
 - #### Plan
 	A **product map**. Contains the features, phases, dependencies of the application.
 
 ### Write the Spec
 - #### Requirements
 	The **business contract**. It's the **what and why** in business terms. Similar to what a developer would get from the user when [[Requirements|gathering requirements]]. It's the **features of the system** and **why they exist**.
-
 - #### Design
-	The **technical contract**.
-
+	The **technical contract**. It's the **architecture** and **infrastructure** of the application. Every choice made for **every tooling and development decision**. It's the briefing developers make for each other.
 - #### Tasks
+	The **implementation plan**. Defines **how much work** and how to perform it. 
+
+### Build and Verify
+- #### Implementation
+	Simply put. The **writing of the code**.
+- #### Review
+	Check the *implementation* against the contract made in the *spec*, with evidence of execution.
+
 ![[Spec Driven Development-1797100541188.webp]]
