@@ -1,6 +1,6 @@
 # What is it?
 
-*SDD*, or *Spec Driven Development* is, from a [[Software Engineering]] perspective, a **new method** for designing, developing and maintaining applications with the usage of [[AI Agents]] as the **means of writing code**.
+*SDD*, or *Spec Driven Development* is, from a [[Software Engineering]] perspective, a **new method** for designing, developing and maintaining applications with the usage of [[Agents]] as the **means of writing code**.
 
 >[!info] This is just vibe coding, right?
 > It might seem similar because it's still [[Large Language Models|LLMs]] writing the code for you, but the methodology to approach and empower the [[Large Language Models|LLM]] is totally different.

@@ -6,7 +6,7 @@ A *Large Language Model*, commonly abbreviated to *LLM* is a [[Artificial Neural
 ___
 ## Modelling
 
-Most *LLMs* used in real-world scenarios are either **fine-tuned models, [[AI Agents]], or assistants**.  The popular usage of *LLM*-based assistants such as *ChatGPT* and *Copilot* rely on **general models**, which have **general knowledge but don't excel at anything particularly**. They have great performance for most use-cases but might not be efficient if you want to perform a **specific task**. If that is the case, one can decide to [[Fine-Tuning|fine-tune]] the model in his last stage of training.
+Most *LLMs* used in real-world scenarios are either **fine-tuned models, [[Agents]], or assistants**.  The popular usage of *LLM*-based assistants such as *ChatGPT* and *Copilot* rely on **general models**, which have **general knowledge but don't excel at anything particularly**. They have great performance for most use-cases but might not be efficient if you want to perform a **specific task**. If that is the case, one can decide to [[Fine-Tuning|fine-tune]] the model in his last stage of training.
 
 The whole chain of training a *LLM* from scratch goes like this:
 
