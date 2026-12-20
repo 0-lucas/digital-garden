@@ -17,6 +17,10 @@ Summary in @.ai/steering/tech-stack.md — read before technical decisions.
 This project uses Spec-Driven Development. 
 1. Every feature has a spec in `.ai/sdd/specs/NNN-name/` 
 2. Read the feature's `.status` BEFORE implementing anything
+3. Never write code before `tasks:approved` 
+4. Ambiguity during implementation: STOP and ask
 
-
+## Rules that apply every session 
+- NEVER expose one workspace's data to another 
+- ALWAYS validate permissions on the server
 ```
